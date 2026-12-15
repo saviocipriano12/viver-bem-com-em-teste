@@ -9,3 +9,5 @@ Abra no Safari do iPhone ou no Chrome do Android. Conta, sincronização e conve
 Os registros ficam no navegador deste aparelho, sem backup remoto. Limpar os dados do site pode apagá-los; outro navegador ou aparelho não recupera os registros. O GitHub não recebe os registros digitados; recebe requisições normais de acesso ao site. Não envie dados pessoais em commits, issues ou arquivos no GitHub.
 
 O aplicativo continua em desenvolvimento e orienta testar com informações fictícias. A publicação não valida o uso com dados reais de saúde, não substitui acompanhamento profissional e não comprova funcionamento nativo em Android ou iPhone.
+
+Verificação da publicação: as sete rotas responderam HTTP 200; navegação e recarregamento do diário funcionaram em tela de 390 × 844. Aviso conhecido: React #418 na renderização inicial, com recuperação da interface. A investigação desse aviso continua pendente.
