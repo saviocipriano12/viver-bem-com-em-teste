@@ -1,8 +1,9 @@
 {
-  "version": "teste-web-2026-12-15",
-  "sourceCommit": "5c51b03ed7c13eb67545e2e3c58109bfb4497ea0",
-  "storage": "local-browser",
-  "account": false,
+  "version": "piloto-conta-2026-12-15",
+  "sourceCommit": "14ff202fdbc8bd0cdc2aaf1f5b6944006d767286",
+  "storage": "supabase",
+  "account": true,
   "ai": false,
-  "nativeValidated": false
+  "nativeValidated": false,
+  "email": "supabase-team-only"
 }
